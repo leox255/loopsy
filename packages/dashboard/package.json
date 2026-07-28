@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@fastify/cors": "^10.0.0",
-    "@fastify/static": "^9.1.3",
+    "@fastify/static": "^10.1.2",
     "@loopsy/protocol": "workspace:*",
     "fastify": "^5.8.5",
     "yaml": "^2.8.3"
